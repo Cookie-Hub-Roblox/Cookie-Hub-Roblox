@@ -17,7 +17,7 @@
 -- scripts/public-repo.mjs writes the line below for each branch (main = production,
 -- staging = staging); keep it the only line that differs between them. A referral copy of
 -- this file (<source>.luau, from roblox-scripts/sources.json) also names its SOURCE.
-local VERSION, CHANNEL, BRANCH = "1.21", "production", "main"
+local VERSION, CHANNEL, BRANCH = "1.22", "production", "main"
 local SOURCE = "rscripts/christmas"
 
 local url = "https://raw.githubusercontent.com/Cookie-Hub-Roblox/Cookie-Hub-Roblox/" .. BRANCH .. "/loaders/" .. VERSION .. ".luau"
