@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer: membongkar turret untuk Gear\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer: membongkar turret untuk mengosongkan slot\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer: menggiling scrap ({1}/{2} Gear)\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer: mendekati {1} yang diam untuk membangunkannya\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer: memasang Candy Turret\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer: turret menembak {1} ({2} amunisi)\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer: menunggu scrap atau target (segera pindah server)\n{1}",

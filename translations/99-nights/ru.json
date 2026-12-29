@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer: разобрал турель на шестерёнки\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer: разбираю турель, чтобы освободить слот\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer: переработка лома ({1}/{2} шест.)\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer: подхожу к спящему {1}, чтобы разбудить\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer: установлена Candy Turret\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer: турель стреляет в {1} ({2} патр.)\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer: ожидание лома или целей (скоро смена сервера)\n{1}",

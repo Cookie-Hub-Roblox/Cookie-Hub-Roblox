@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer: đã tháo tháp pháo lấy Bánh Răng\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer: đang tháo tháp pháo để trống chỗ\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer: đang nghiền phế liệu ({1}/{2} Bánh Răng)\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer: đang lại gần {1} đang ngủ để đánh thức\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer: đã đặt Candy Turret\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer: tháp pháo đang bắn {1} ({2} đạn)\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer: đang chờ phế liệu hoặc mục tiêu (sắp đổi máy chủ)\n{1}",

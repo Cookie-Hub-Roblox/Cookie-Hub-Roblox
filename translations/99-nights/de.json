@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer: Geschütz für Zahnräder abgebaut\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer: baue ein Geschütz ab, um Platz zu schaffen\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer: zerkleinere Schrott ({1}/{2} Zahnräder)\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer: bewege mich zu schlafendem {1}, um es zu wecken\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer: Candy Turret platziert\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer: Geschütz beschießt {1} ({2} Munition)\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer: warte auf Schrott oder Ziele (wechsle bald den Server)\n{1}",

@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer：ギア回収のためタレットを解体\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer：空き枠を作るためタレットを解体中\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer：スクラップを粉砕中（{1}/{2} ギア）\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer：休眠中の{1}に近づいて起こしています\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer：Candy Turret を設置しました\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer：タレットが {1} を攻撃中（残弾 {2}）\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer：スクラップまたは対象を待機中（まもなくサーバー移動）\n{1}",
