@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer：已拆除砲塔換取齒輪\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer：正在拆除一座砲塔以騰出空位\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer：正在粉碎廢料（{1}/{2} 齒輪）\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer：靠近休眠的 {1} 以喚醒它\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer：已放置 Candy Turret\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer：砲塔正在射擊 {1}（剩餘 {2} 發彈藥）\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer：等待廢料或目標（即將切換伺服器）\n{1}",

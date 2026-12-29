@@ -907,6 +907,7 @@
   "Engineer: dismantled turret for Gears\n{1}": "Engineer: รื้อป้อมปืนเพื่อรับเฟืองแล้ว\n{1}",
   "Engineer: dismantling a turret to free a slot\n{1}": "Engineer: กำลังรื้อป้อมปืนเพื่อเปิดช่องว่าง\n{1}",
   "Engineer: grinding scrap ({1}/{2} Gears)\n{3}": "Engineer: กำลังย่อยเศษเหล็ก ({1}/{2} เฟือง)\n{3}",
+  "Engineer: moving near dormant {1} to wake it\n{2}": "Engineer: กำลังเข้าใกล้ {1} ที่อยู่นิ่งเพื่อปลุก\n{2}",
   "Engineer: placed Candy Turret\n{1}": "Engineer: วาง Candy Turret แล้ว\n{1}",
   "Engineer: turret shooting {1} ({2} ammo)\n{3}": "Engineer: ป้อมปืนกำลังยิง {1} ({2} กระสุน)\n{3}",
   "Engineer: waiting for scrap or targets (hopping server soon)\n{1}": "Engineer: กำลังรอเศษเหล็กหรือเป้าหมาย (จะเปลี่ยนเซิร์ฟเวอร์เร็วๆ นี้)\n{1}",
